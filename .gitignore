@@ -1,0 +1,7 @@
+KeySounds.exe
+KeySounds.ini
+# made by build.ps1
+keysounds.ico
+sounds.txt
+*.wav
+preview.html
